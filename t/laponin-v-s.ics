@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MSU Yerevan//Raspisanie//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Расписание: Лапонин В.С. — МГУ Ере
+ ван
+X-WR-TIMEZONE:Asia/Yerevan
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:t2575349@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20260914T073000Z
+DTEND:20260914T090000Z
+SUMMARY:Пересдача: по записи (индивидуально)
+LOCATION:аудитория уточняется
+DESCRIPTION:Группы: 301\nЛапонин В.С.\nочно\nдобав
+ лено 11.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/laponin-v-s.html
+END:VEVENT
+END:VCALENDAR

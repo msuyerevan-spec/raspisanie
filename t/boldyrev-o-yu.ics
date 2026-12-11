@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MSU Yerevan//Raspisanie//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Расписание: Болдырев О.Ю. — МГУ Ер
+ еван
+X-WR-TIMEZONE:Asia/Yerevan
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:t2579547@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20260930T093000Z
+DTEND:20260930T110000Z
+SUMMARY:Пересдача: по записи (индивидуально)
+LOCATION:аудитория уточняется
+DESCRIPTION:Группы: 202M\nБолдырев О.Ю.\nочно\nдоба
+ влено 11.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/boldyrev-o-yu.html
+END:VEVENT
+END:VCALENDAR

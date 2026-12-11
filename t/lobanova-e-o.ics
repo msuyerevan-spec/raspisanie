@@ -1,0 +1,366 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MSU Yerevan//Raspisanie//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Расписание: Лобанова Е.О. — МГУ Ер
+ еван
+X-WR-TIMEZONE:Asia/Yerevan
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:t281018@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261112T085000Z
+DTEND:20261112T102000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281019@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261112T085000Z
+DTEND:20261112T102000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281020@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261112T103000Z
+DTEND:20261112T120000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281021@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261112T103000Z
+DTEND:20261112T120000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281042@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261119T085000Z
+DTEND:20261119T102000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281043@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261119T085000Z
+DTEND:20261119T102000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281044@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261119T103000Z
+DTEND:20261119T120000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281045@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261119T103000Z
+DTEND:20261119T120000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t516562@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261120T111000Z
+DTEND:20261120T124000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн\nд
+ обавлено 19.11
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t516563@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261120T111000Z
+DTEND:20261120T124000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн\nд
+ обавлено 19.11
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281069@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261126T085000Z
+DTEND:20261126T102000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281070@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261126T085000Z
+DTEND:20261126T102000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281071@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261126T103000Z
+DTEND:20261126T120000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281072@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261126T103000Z
+DTEND:20261126T120000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281094@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261203T085000Z
+DTEND:20261203T102000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281095@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261203T085000Z
+DTEND:20261203T102000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281096@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261203T103000Z
+DTEND:20261203T120000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t281097@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261203T103000Z
+DTEND:20261203T120000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493445@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261211T085000Z
+DTEND:20261211T102000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн\nд
+ обавлено 10.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493446@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261211T085000Z
+DTEND:20261211T102000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн\nд
+ обавлено 10.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493447@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261211T103000Z
+DTEND:20261211T120000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн\nд
+ обавлено 10.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493448@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261211T103000Z
+DTEND:20261211T120000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн\nд
+ обавлено 10.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493468@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261217T085000Z
+DTEND:20261217T102000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493469@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261217T085000Z
+DTEND:20261217T102000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493470@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261217T103000Z
+DTEND:20261217T120000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493471@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261217T103000Z
+DTEND:20261217T120000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493475@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261218T111000Z
+DTEND:20261218T124000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн\nд
+ обавлено 10.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493476@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261218T111000Z
+DTEND:20261218T124000Z
+SUMMARY:Введение в экономику
+LOCATION:онлайн
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн\nд
+ обавлено 10.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493495@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261224T103000Z
+DTEND:20261224T120000Z
+SUMMARY:Зачёт: Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493496@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261224T103000Z
+DTEND:20261224T120000Z
+SUMMARY:Зачёт: Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493497@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261224T121000Z
+DTEND:20261224T134000Z
+SUMMARY:Зачёт: Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-1\nЛобанова Е.О.\nонлайн\nд
+ обавлено 10.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t2493498@raspisanie.msu-yerevan
+DTSTAMP:20261211T121029Z
+DTSTART:20261224T121000Z
+DTEND:20261224T134000Z
+SUMMARY:Зачёт: Введение в экономику
+LOCATION:онлайн (группа подключается из ауд. 1
+ 10)
+DESCRIPTION:Группы: 106-2\nЛобанова Е.О.\nонлайн\nд
+ обавлено 10.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/lobanova-e-o.html
+END:VEVENT
+END:VCALENDAR
