@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MSU Yerevan//Raspisanie//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Расписание: Ушкалова Д.И. — МГУ Ер
+ еван
+X-WR-TIMEZONE:Asia/Yerevan
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:t3057659@raspisanie.msu-yerevan
+DTSTAMP:20261225T084850Z
+DTSTART:20261219T103000Z
+DTEND:20261219T120000Z
+SUMMARY:Экономическая политика
+LOCATION:онлайн
+DESCRIPTION:Группы: 406\nУшкалова Д.И.\nонлайн\nдо
+ бавлено 17.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/ushkalova-d-i.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t3057660@raspisanie.msu-yerevan
+DTSTAMP:20261225T084850Z
+DTSTART:20261219T121000Z
+DTEND:20261219T134000Z
+SUMMARY:Экономическая политика
+LOCATION:онлайн
+DESCRIPTION:Группы: 406\nУшкалова Д.И.\nонлайн\nдо
+ бавлено 17.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/ushkalova-d-i.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t3299230@raspisanie.msu-yerevan
+DTSTAMP:20261225T084850Z
+DTSTART:20261221T103000Z
+DTEND:20261221T120000Z
+SUMMARY:Экономическая политика
+LOCATION:онлайн
+DESCRIPTION:Группы: 406\nУшкалова Д.И.\nонлайн\nдо
+ бавлено 21.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/ushkalova-d-i.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t3299231@raspisanie.msu-yerevan
+DTSTAMP:20261225T084850Z
+DTSTART:20261221T121000Z
+DTEND:20261221T134000Z
+SUMMARY:Экономическая политика
+LOCATION:онлайн
+DESCRIPTION:Группы: 406\nУшкалова Д.И.\nонлайн\nдо
+ бавлено 21.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/ushkalova-d-i.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t3057677@raspisanie.msu-yerevan
+DTSTAMP:20261225T084850Z
+DTSTART:20261228T103000Z
+DTEND:20261228T120000Z
+SUMMARY:Экономическая политика
+LOCATION:онлайн
+DESCRIPTION:Группы: 406\nУшкалова Д.И.\nонлайн\nдо
+ бавлено 17.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/ushkalova-d-i.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t3057678@raspisanie.msu-yerevan
+DTSTAMP:20261225T084850Z
+DTSTART:20261228T121000Z
+DTEND:20261228T134000Z
+SUMMARY:Экономическая политика
+LOCATION:онлайн
+DESCRIPTION:Группы: 406\nУшкалова Д.И.\nонлайн\nдо
+ бавлено 17.12
+URL:https://msuyerevan-spec.github.io/raspisanie/t/ushkalova-d-i.html
+END:VEVENT
+END:VCALENDAR
